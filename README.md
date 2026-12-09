@@ -2,6 +2,7 @@
 
 [![Lean 4](https://img.shields.io/badge/Lean-4.36.0_(Init--only)-blue)](https://lean-lang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![unsolved-science PR](https://img.shields.io/badge/unsolved--science-PR_%234805-purple)](https://github.com/Okidoki9903/unsolved-science/pull/4805)
 
 Standalone pure Lean 4 (`v4.36.0`, `Init`-only, zero external imports, zero custom axioms) first-principles resolution of **Open Problem 6** (Section 4, p. 9) from M. De Angelis, *Mathematical Contributions to the Dynamics of the Josephson Junctions: State of the Art and Open Problems* (`arXiv:1509.03054v2`, `ARXP-30066`): extending the analysis of
 
