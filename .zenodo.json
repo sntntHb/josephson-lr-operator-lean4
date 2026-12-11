@@ -1,0 +1,23 @@
+{
+  "title": "Resolution of Open Problem 6 on the Josephson Parabolic Integro-Differential Operator $\\mathcal{L}_R$ (arXiv:1509.03054v2)",
+  "description": "Standalone pure Lean 4 (v4.36.0, Init-only, zero external imports, zero custom axioms) first-principles resolution of Open Problem 6 (Section 4, p. 9) from M. De Angelis, Mathematical Contributions to the Dynamics of the Josephson Junctions: State of the Art and Open Problems (arXiv:1509.03054v2, ARXP-30066): extending the analysis of",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:1509.03054",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
